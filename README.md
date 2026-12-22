@@ -62,3 +62,4 @@ Pin one model file and one port in a project folder from day one, and write the 
 Llamafile is an open source project by Mozilla and contributors. Model licences come from the GGUF weights you choose to run, so check each model's terms before distributing a bundled executable. Windows behaviour can differ across releases.
 
 <!-- m:d53da301f7 -->
+
